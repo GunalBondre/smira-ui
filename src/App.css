@@ -1,0 +1,126 @@
+/* Import design system tokens */
+@import './design-system/tokens/colors.css';
+@import './design-system/tokens/spacing.css';
+@import './design-system/tokens/typography.css';
+
+/* App Layout */
+.app {
+	min-height: 100vh;
+	background-color: var(--color-background);
+	color: var(--color-text-primary);
+	font-family: var(--font-family-sans);
+	line-height: var(--line-height-normal);
+}
+
+.app-header {
+	background-color: var(--color-background-elevated);
+	border-bottom: 1px solid var(--color-border-primary);
+	padding: var(--space-6) var(--space-4);
+	text-align: center;
+}
+
+.app-header h1 {
+	font-size: var(--font-size-4xl);
+	font-weight: var(--font-weight-bold);
+	margin: 0 0 var(--space-2) 0;
+	color: var(--color-text-primary);
+}
+
+.app-header p {
+	font-size: var(--font-size-lg);
+	color: var(--color-text-secondary);
+	margin: 0 0 var(--space-6) 0;
+}
+
+.theme-controls {
+	display: flex;
+	gap: var(--space-2);
+	justify-content: center;
+	flex-wrap: wrap;
+}
+
+.app-main {
+	max-width: 1200px;
+	margin: 0 auto;
+	padding: var(--space-8) var(--space-4);
+}
+
+.component-showcase h2 {
+	font-size: var(--font-size-3xl);
+	font-weight: var(--font-weight-bold);
+	margin: 0 0 var(--space-8) 0;
+	text-align: center;
+	color: var(--color-text-primary);
+}
+
+.showcase-section {
+	margin-bottom: var(--space-12);
+	padding: var(--space-6);
+	background-color: var(--color-background-elevated);
+	border-radius: var(--radius-lg);
+	border: 1px solid var(--color-border-primary);
+}
+
+.showcase-section h3 {
+	font-size: var(--font-size-xl);
+	font-weight: var(--font-weight-semibold);
+	margin: 0 0 var(--space-4) 0;
+	color: var(--color-text-primary);
+}
+
+.button-grid {
+	display: flex;
+	gap: var(--space-3);
+	flex-wrap: wrap;
+	align-items: center;
+}
+
+.interactive-demo {
+	text-align: center;
+}
+
+.interactive-demo p {
+	font-size: var(--font-size-lg);
+	font-weight: var(--font-weight-medium);
+	margin: 0 0 var(--space-4) 0;
+	color: var(--color-text-primary);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+	.app-header {
+		padding: var(--space-4) var(--space-3);
+	}
+
+	.app-header h1 {
+		font-size: var(--font-size-3xl);
+	}
+
+	.app-header p {
+		font-size: var(--font-size-base);
+	}
+
+	.app-main {
+		padding: var(--space-6) var(--space-3);
+	}
+
+	.showcase-section {
+		padding: var(--space-4);
+	}
+
+	.button-grid {
+		gap: var(--space-2);
+	}
+}
+
+/* Focus styles for better accessibility */
+*:focus-visible {
+	outline: 2px solid var(--color-border-focus);
+	outline-offset: 2px;
+}
+
+/* Smooth transitions for theme changes */
+* {
+	transition: background-color 0.2s ease, color 0.2s ease,
+		border-color 0.2s ease;
+}
