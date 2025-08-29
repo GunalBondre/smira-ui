@@ -16,7 +16,7 @@ A modern, accessible, and flexible design system that addresses common pain poin
 ## 🏗️ Architecture Overview
 
 ```
-src/design-system/
+src/packages/
 ├── tokens/           # Design tokens (colors, spacing, typography)
 ├── primitives/       # Low-level building blocks
 ├── components/       # High-level compound components

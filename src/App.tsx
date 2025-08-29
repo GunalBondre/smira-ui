@@ -1,5 +1,5 @@
-import React, { useState } from 'react';
-import { Button, applyTheme, getCurrentTheme } from './design-system';
+import { useState } from 'react';
+import { Button, applyTheme, getCurrentTheme } from './packages';
 import './App.css';
 
 function App() {

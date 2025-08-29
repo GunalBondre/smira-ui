@@ -16,7 +16,7 @@ Smira UI is a modern design system that addresses the pain points of existing so
 ## 🏗️ Architecture Overview
 
 ```
-src/design-system/
+src/packages/
 ├── tokens/           # Design tokens (colors, spacing, typography)
 ├── primitives/       # Low-level building blocks
 ├── components/       # High-level compound components
@@ -111,7 +111,7 @@ interface Theme {
 ### **Runtime Theme Switching**
 
 ```typescript
-import { applyTheme } from '@smira-ui/design-system';
+import { applyTheme } from '@smira-ui/packages';
 
 // Switch themes
 applyTheme('dark');
@@ -153,9 +153,9 @@ applyTheme('high-contrast');
 
 ```typescript
 // Import only what you need
-import { Button } from '@smira-ui/design-system/components';
-import { tokens } from '@smira-ui/design-system/tokens';
-import { applyTheme } from '@smira-ui/design-system/themes';
+import { Button } from '@smira-ui/packages/components';
+import { tokens } from '@smira-ui/packages/tokens';
+import { applyTheme } from '@smira-ui/packages/themes';
 ```
 
 ### **Bundle Sizes**
@@ -242,7 +242,7 @@ import { applyTheme } from '@smira-ui/design-system/themes';
 
 ### **Adding New Components**
 
-1. Create component in `src/design-system/components/`
+1. Create component in `src/packages/components/`
 2. Add TypeScript interfaces
 3. Implement accessibility features
 4. Create CSS module with design tokens
